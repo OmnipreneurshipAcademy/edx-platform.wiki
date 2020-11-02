@@ -1,2 +1,26 @@
 # Unit Tests
 
+Following is the [link](https://docs.google.com/presentation/d/1T_mEyQFGGCBixcU7Wq1zc91Zkrvd1IoWz4qQH-vATF0/edit#slide=id.ga6a910e118_0_82) to understand the Circleci and unit testing flow for ADG, It also includes guidelines on how to perform tests locally for lms/cms. [Here](https://arbisoft.slack.com/files/UGYFG1RNG/F01DD4EEGNB/zoom_0.mp4) is the link to the session by @zahid-ali. Thanks to @zahid-ali for the session and detailed slides.
+
+## Guidelines:
+* Write unit tests for all the changes.
+* Always fix core unit tests after making core code changes (May be by patching or Waffle Switches).
+* Write unit tests for new features and also for the core changes that you made but all of these will go to the **adg/** directory.
+
+## Issues and Fixes:
+### Overridden a core class and updated the imports in core code
+
+If you have overridden a core class and then just imported your class where-ever the core class was being used then the edx core test cases will fail because of the new import. What we can do to avoid this is to patch the new class with the older one in the tests so that the test cases will pass.
+
+A sample for that is:
+
+`patcher = mock.patch('openedx.core.djangoapps.user_authn.views.register.RegistrationFormFactory', new=RegistrationFormFactory)`
+
+`self.mock_class = patcher.start()`
+
+`self.addCleanup(patcher.stop)`
+
+* Add the above code in setUp of your tests.
+* You will have to update the classpath and the new argument.
+* Path **MUST** be the path of usage but **not** where it is defined. Like in above example I used **RegistrationFormFactory** in the file _register.py_ so I want add patch for _register.py_
+* The new argument contains the old class which I want to use instead of my new class which is the core class which I have overridden.
