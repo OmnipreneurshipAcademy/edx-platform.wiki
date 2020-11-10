@@ -36,5 +36,14 @@ This page maintains the log of all the core changes that we made in the core cod
    * settings needed to be updated to make the required changes work.
 
 ***
+## 2. ADG Testing pieline ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/25)) ([LP-2431](https://philanthropyu.atlassian.net/browse/LP-2431))
+1. Added new method `pytest_collection_modifyitems` in `edx-platform/conftest.py` from **line # 38 to 58**
 
-## 2. Next Change Title Goes Here ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/XX)) ([LP-XXXX](https://philanthropyu.atlassian.net/browse/LP-2439))
+**Reason:** This method is necessary to skip edx tests that are failing. This method cannot be created in any other file.
+
+2. Updated `edx-platform/codecov.yml`
+
+**Reason:** `codecov.yml` contains configuration for coverage reporting. Its configurations are updated as per ADG needs. This file cannot be moved to any other location.
+***
+
+## 3. Next Change Title Goes Here ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/XX)) ([LP-XXXX](https://philanthropyu.atlassian.net/browse/LP-2439))
