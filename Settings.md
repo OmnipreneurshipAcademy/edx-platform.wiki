@@ -32,5 +32,5 @@ If you face **ImportError: No module named 'mandrill'** on local machine this me
 3. Activate enviornment > **`source /edx/app/edxapp/venv/edxapp/bin/activate`**
 4. Install requirements > **`paver install_prereqs`**
 5. Add MANDRILL_API_KEY in `/edx/etc/lms.yml`
-  1. vi /edx/etc/lms.yml
-  2. At the end of file add 'MANDRILL_API_KEY: 'tadfDyWUJLF4HiK0Rr9VPg'' 
+   1. vi /edx/etc/lms.yml
+   2. At the end of file add 'MANDRILL_API_KEY: 'tadfDyWUJLF4HiK0Rr9VPg'' 
