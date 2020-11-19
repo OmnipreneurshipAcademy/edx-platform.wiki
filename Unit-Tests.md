@@ -3,8 +3,8 @@
 Following is the [link](https://docs.google.com/presentation/d/1T_mEyQFGGCBixcU7Wq1zc91Zkrvd1IoWz4qQH-vATF0/edit#slide=id.ga6a910e118_0_82) to understand the Circleci and unit testing flow for ADG, It also includes guidelines on how to perform tests locally for lms/cms. [Here](https://arbisoft.slack.com/files/UGYFG1RNG/F01DD4EEGNB/zoom_0.mp4) is the link to the session by @zahid-ali. Thanks to @zahid-ali for the session and detailed slides.
 
 ## Guidelines:
-### Recommended:
-* Use `is_testing_environment` method from utils whenever you are doing core changes. If env in a test env then let the core code execute else our changed code will be executed. You can find examples in the code.
+> ### Recommended:
+> * Use `is_testing_environment` method from utils whenever you are doing core changes. If env in a test env then let the core code execute else our changed code will be executed. You can find examples in the code.
 * Write unit tests for all the changes.
 * Always fix core unit tests after making core code changes (May be by patching or Waffle Switches).
 * Write unit tests for new features and also for the core changes that you made but all of these will go to the **adg/** directory.
