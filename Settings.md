@@ -7,7 +7,7 @@ This page contains all the settings required for the edX-platform.
 
 
 ## Enable ADG theme:
-* Refer to the devstack readme to enable the theme for ADG.
+* Refer to the devstack [readme](https://github.com/OmnipreneurshipAcademy/devstack/tree/waqar/LP-2340#enable-adg-theme) to enable the theme for ADG.
 
 ## Enable language support:
 * Go to the _/admin_ and open _dark lang configs table_.
