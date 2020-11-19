@@ -46,4 +46,4 @@ This page maintains the log of all the core changes that we made in the core cod
 **Reason:** `codecov.yml` contains configuration for coverage reporting. Its configurations are updated as per ADG needs. This file cannot be moved to any other location.
 ***
 
-## 3. Next Change Title Goes Here ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/XX)) ([LP-XXXX](https://philanthropyu.atlassian.net/browse/LP-2439))
+## 3. Send all OTB emails using mandrill templates ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/31)) ([LP-2418](https://philanthropyu.atlassian.net/browse/LP-2418))
