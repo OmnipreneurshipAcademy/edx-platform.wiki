@@ -1,0 +1,27 @@
+# Settings for edX-platform
+
+This page contains all the settings required for the edX-platform.
+
+
+***
+
+
+## Enable ADG theme:
+* Refer to the devstack readme to enable the theme for ADG.
+
+## Enable language support:
+* Go to the _/admin_ and open _dark lang configs table_.
+* Add a new dark lang config
+* Make sure the new config is enabled and add **en,ar** in **Released languages** textbox and save. Now you will see a language switch at the home page. English and Arabic is supported for now.
+
+## Registration page settings:
+Add/Update following settings in your lms container.
+* After starting the container, run **make lms-shell**.
+* After getting in to the shell of lms, open **../../../etc/lms.yml** and Update or Add the settings given in the description [here](https://philanthropyu.atlassian.net/browse/DDO-14).
+* After adding the settings in the file lms.yml save the file and exit from the container.
+* Now we want these changes to persist so we need to commit.
+* Run **docker ps** locate the lms image in the list of images.
+* Now run **docker commit CONTAINER_ID IMAGE**. Replace container_id and image name with the container_id and name of lms container as listed by the previous command.
+* Restart lms and you will see all the changes.
+
+
