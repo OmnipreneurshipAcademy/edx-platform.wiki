@@ -50,15 +50,11 @@ This page maintains the log of all the core changes that we made in the core cod
 In this PR we send all edx out of the emails using our Mandrill templates as edx is already sending those emails using [edx-ace](https://github.com/edx/edx-ace) so we aren't removing this implementation as we don't want to break edx unit tests for that we added an implementation that check(is_testing_environment) if server is running in testing environment or local or production environment. 
 ### List of core changes
 1.Change `AUTOMATIC_AUTH_FOR_TESTING` setting in `lms/envs/devstack.py` at **line#323** to send account activation email on local server.
-
 2. Added account activation email in `openedx/core/djangoapps/user_authn/views/register.py > def create_account_with_params()` method from **line#222-225**
-
 3. Added reset/change password email in `openedx/core/djangoapps/user_authn/views/password_reset.py > def save()` method from **line#186-189**
-
 4. Added enrollment invitation email `lms/djangoapps/instructor/enrollment.py > def enroll_email()` from **line#163-166 and line#175-178**
-
 5. Added following changes in `common/djangoapps/student/views/management.py`
-  1. Added required imports from **line#45-50**
-  2. Added enrollment email in `def change_enrollment()` from **line#369-370**
-  3. Added email change verification email in `def do_email_change_request()` from **line#681-684**
-  4. Added email change confirmation emails in `def confirm_email_change()` from l**ine#792-795** and **line#808-811**
+   1. Added required imports from **line#45-50**
+   2. Added enrollment email in `def change_enrollment()` from **line#369-370**
+   3. Added email change verification email in `def do_email_change_request()` from **line#681-684**
+   4. Added email change confirmation emails in `def confirm_email_change()` from l**ine#792-795** and **line#808-811**
