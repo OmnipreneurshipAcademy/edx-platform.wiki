@@ -29,7 +29,7 @@ Add/Update following settings in your lms container.
 If you face **ImportError: No module named 'mandrill'** on local machine this means that you need to install and configure mandrill. For this we added mandrill in requirement file `edx-platform/requirements/adg/base.txt`. To install mandrill you need to follow following steps.
 1. Go to lms shell > In terminal from devstack directory **`make lms-shell`**
 2. Change user to edxapp user > **`sudo su edxapp`**
-3. Activate enviornment > **`source /edx/app/edxapp/venv/edxapp/bin/activate`**
+3. Activate environment > **`source /edx/app/edxapp/venvs/edxapp/bin/activate`**
 4. Install requirements > **`paver install_prereqs`**
 5. Add MANDRILL_API_KEY in `/edx/etc/lms.yml`
    1. vi /edx/etc/lms.yml
