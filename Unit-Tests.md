@@ -9,6 +9,14 @@ Following is the [link](https://docs.google.com/presentation/d/1T_mEyQFGGCBixcU7
 * Always fix core unit tests after making core code changes (May be by patching or Waffle Switches).
 * Write unit tests for new features and also for the core changes that you made but all of these will go to the **adg/** directory.
 
+### suspendingreceiver
+Use `from openedx.adg.lms.utils.decorators import suspendingreceiver` instead of `from django.dispatch import receiver`, if you want your receiver not to catch any signal. We can mute ADG signal but we cannot mute Edx signal, so this is the way to avoid executing the receiver code.
+
+In-order to write unit tests of such a receiver see this [pull request](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/34/files#diff-6d1be44b278f478b086711d67768695018fa71ff24439f5aafbea6a63f824f26)
+
+### mute_signal
+If you want to mute signal generating from your unit test, you can use `mute_signal` fixture, via annotation `@pytest.mark.mute_signals` or as unit test param.
+
 ## Issues and Fixes:
 ### Overridden a core class and updated the imports in core code
 
