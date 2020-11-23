@@ -58,3 +58,15 @@ In this PR we send all edx out of the emails using our Mandrill templates as edx
    2. Added enrollment email in `def change_enrollment()` from **line#369-370**
    3. Added email change verification email in `def do_email_change_request()` from **line#681-684**
    4. Added email change confirmation emails in `def confirm_email_change()` from l**ine#792-795** and **line#808-811**
+
+***
+
+## 4. Pytest fitxture added in root conftest.py file
+A pytest fitxture `mute_signals` is added in root conftest.py file so that it can be used explicitly in ADG tests where required.
+- /conftest.py (61 - 79)
+##### Why this core change is inevitable? Why you can't move this change to `philu_overrides`?
+The best place for fixtures which you want to use in any ADG app is conftest.py file at root.
+##### Link of the ticket?
+[LP-2447](https://philanthropyu.atlassian.net/browse/LP-2447)
+##### Link of the PR?
+[PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/34)
