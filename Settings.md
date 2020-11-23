@@ -45,5 +45,6 @@ MAILCHIMP_API_KEY: 'ADD_KEY_HERE'
 MAILCHIMP_LIST_ID: 'ADD_ID_HERE'
 ```
 6. Got to studio-shell and repeat same process but for Studio yml file `vim /edx/etc/studio.yml`
+7. Commit your docker image
 
 
