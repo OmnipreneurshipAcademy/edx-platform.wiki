@@ -35,7 +35,7 @@ If you face **ImportError: No module named 'mandrill'** on local machine this me
    1. vim /edx/etc/lms.yml
    2. At the end of file add 'MANDRILL_API_KEY: 'MANDRILL_API_KEY_KEY_HERE'
 
-## Import Error: Marilchimp Issue (Configuring Marilchimp on local machine)
+## Import Error: MailChimp Issue (Configuring MailChimp on local machine)
 
 Follow the first 4 steps as mentioned for Mandrill, next two steps are:
 
