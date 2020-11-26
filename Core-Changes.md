@@ -64,3 +64,29 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 [LP-2447](https://philanthropyu.atlassian.net/browse/LP-2447)
 ##### Link of the PR?
 [PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/34)
+
+
+***
+
+## 5. Sign-in and Forgot password ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/49)) ([LP-2348](https://philanthropyu.atlassian.net/browse/LP-2348)) [LP-2349](https://philanthropyu.atlassian.net/browse/LP-2349)
+1. Updated form placeholders, instructions and labels as required by the designs [here](https://www.figma.com/file/ZcJYkDGaxDw0I42H1DYvZX/ADG-Phase-1?node-id=1604%3A1959)
+
+> **_lms/static/js/student_account/views/LoginView.js_** updated success message for forgot password
+
+> **_openedx/core/djangoapps/user_authn/views/login_form.py_** Overridden the `get_login_session_form` method.
+
+> **_openedx/core/djangoapps/user_authn/views/password_reset.py_** Overridden the `get_password_reset_form` method.
+
+> **_webpack.common.config.js_** Updated path to `PasswordResetConfirmation` react component as we have overridden and moved it to adg directory
+
+
+2. Form needed updates and did those updates in overridden form and used that in place of core forms, Success message was loaded from a backbone view as it was hard coded so had to do core change, Path must be changed for the component as we have overridden it.
+
+3. * Overridden methods in adg directory to use those I had to do a few core changes
+   * Overridden react component and also had to override the path to that.
+   * Success message was hard coded so had to change that in core file.
+
+
+***
+
+## 6. Next Change Goes Here
