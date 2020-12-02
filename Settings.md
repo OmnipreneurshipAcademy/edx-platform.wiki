@@ -39,11 +39,17 @@ If you face **ImportError: No module named 'mandrill'** on local machine this me
 
 Follow the first 4 steps as mentioned for Mandrill, next two steps are:
 
-5. Got to lms-shell and open LMS yml file and add the following keys at the end of file `vim /edx/etc/lms.yml`
+5. Got to lms-shell and open LMS yml file and add the following keys at the end of file
+
+You can open file with vim `vim /edx/etc/lms.yml`
+
 ```
 MAILCHIMP_API_KEY: 'ADD_KEY_HERE'
 MAILCHIMP_LIST_ID: 'ADD_ID_HERE'
 ```
+
+Save changes by using command `docker commit -m="Your Message" IMAGE_ID_HERE edxops/edxapp:juniper.master`
+
 6. Got to studio-shell and repeat step 5 but for Studio yml file `vim /edx/etc/studio.yml`
 7. Commit your docker image
 
