@@ -41,11 +41,10 @@ Follow the first 4 steps as mentioned for Mandrill, next two steps are:
 
 5. Got to lms-shell and open LMS yml file and add the following keys at the end of file
 
-You can open file with vim `vim /edx/etc/lms.yml`
+You can open file with vim `vim /edx/etc/lms.yml` and add following keys
 
-MAILCHIMP_API_KEY: '[MAILCHIMP_API_KEY](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
-
-MAILCHIMP_LIST_ID: '[MAILCHIMP_LIST_ID](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
+1. MAILCHIMP_API_KEY: '[MAILCHIMP_API_KEY](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
+1. MAILCHIMP_LIST_ID: '[MAILCHIMP_LIST_ID](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
 
 Save docker changes by using command `docker commit -m="Your Message" IMAGE_ID_HERE edxops/edxapp:juniper.master`
 
