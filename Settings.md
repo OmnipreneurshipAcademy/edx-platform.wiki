@@ -33,7 +33,7 @@ If you face **ImportError: No module named 'mandrill'** on local machine this me
 4. Install requirements > **`paver install_prereqs`**
 5. Add MANDRILL_API_KEY in `/edx/etc/lms.yml`
    1. vim /edx/etc/lms.yml
-   2. At the end of file add 'MANDRILL_API_KEY: 'MANDRILL_API_KEY_KEY_HERE'
+   2. At the end of file add 'MANDRILL_API_KEY: '[MANDRILL_API_KEY_KEY_HERE](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
 
 ## Import Error: MailChimp Issue (Configuring MailChimp on local machine)
 
@@ -44,8 +44,8 @@ Follow the first 4 steps as mentioned for Mandrill, next two steps are:
 You can open file with vim `vim /edx/etc/lms.yml`
 
 ```
-MAILCHIMP_API_KEY: 'ADD_KEY_HERE'
-MAILCHIMP_LIST_ID: 'ADD_ID_HERE'
+MAILCHIMP_API_KEY: '[ADD_KEY_HERE](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
+MAILCHIMP_LIST_ID: '[ADD_ID_HERE](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
 ```
 
 Save docker changes by using command `docker commit -m="Your Message" IMAGE_ID_HERE edxops/edxapp:juniper.master`
