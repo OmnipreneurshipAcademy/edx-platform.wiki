@@ -197,4 +197,11 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 12. Next Change Goes Here
+## 12. Language selector JS
+
+> **_common/static/js/src/lang_edx.js_** changed settings_language_selector.
+
+I am not able to find the PR and ticket for this change.
+
+***
+## 13. Next Change Goes Here
