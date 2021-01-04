@@ -65,7 +65,6 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 ##### Link of the PR?
 [PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/34)
 
-
 ***
 
 ## 5. Sign-in and Forgot password ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/49)) ([LP-2348](https://philanthropyu.atlassian.net/browse/LP-2348)) [LP-2349](https://philanthropyu.atlassian.net/browse/LP-2349)
@@ -86,7 +85,116 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
    * Overridden react component and also had to override the path to that.
    * Success message was hard coded so had to change that in core file.
 
+***
+
+## 6. Theme Integration
+1. Integrated ADG theme
+
+> **_.gitignore_** added theme folder to ignore from git.
+
+> **_.tx/config_** ADG transifex configurations added.
+
+> **_conf/locale/config.yaml_** Updated locales used only ar, en
+
+> **_lms/envs/common.py_** Updated languages, kept only arabic and english
+
+> **_lms/envs/devstack.py_** Updated ADG theme DIRS
+
+> **_cms/static/js/i18n/ar/djangojs.js_** UPDATED TRANSLATIONS
+
+
+2. Added and updated required settings for localization. Also updated the translations.
 
 ***
 
-## 6. Next Change Goes Here
+## 7. Password eye icon integration ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/85)) ([LP-2477](https://philanthropyu.atlassian.net/browse/LP-2477))
+1. Integrated ADG theme
+
+> **_cms/envs/common.py_** Added context processor for cdn link ADG_CONTEXT_PROCESSORS.
+
+> **_cms/envs/common.py_** ADG context processor for CDN-link added.
+
+
+2. Needed to pass cdn link to templates as it was used in many templates.
+
+***
+
+## 8. Mailchimp integration ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/42)) ([LP-2447](https://philanthropyu.atlassian.net/browse/LP-2447))
+
+1. Moved installed apps to a separate file and used that to integrate it in installed apps for lms and cms.
+
+> **_cms/envs/common.py_** Added adg apps named ADG_COMMON_INSTALLED_APPS and SUSPEND_RECEIVERS is added to suspend receivers for testing.
+
+> **_cms/envs/production.py_** Added mailchimp LIST_ID and API_KEY
+
+> **_cms/envs/test.py_** Added test settings for mailchimp
+
+> **_conftest.py_** Added fixture to mute signals while testing.
+
+> **_lms/envs/common.py_** added setting SUSPEND_RECEIVERS and added ADG_COMMON_INSTALLED_APPS.
+
+> **_lms/envs/production.py_** Added mailchimp list id and API key settings.
+
+> **_lms/envs/test.py_** Added test settings for mailchimp list id, API key and suspend receivers.
+
+2. Added settings required for mailchimp syncing.
+
+***
+
+## 9. Header and Footer designs ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/81)) ([LP-2469](https://philanthropyu.atlassian.net/browse/LP-2469))
+1. Updated header and footer.
+
+> **_lms/envs/common.py_** Updated MKTG_URL_LINK_MAP.
+
+2. Updated marketing link map for header and footer.
+
+***
+
+## 9. Setup Mandrill Client for ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/13)) ([LP-2390](https://philanthropyu.atlassian.net/browse/LP-2390))
+
+1. Setup for mandrill client.
+
+> **_.github/workflows/quality.yml_** Updated github action to install adg requirements.
+
+> **_lms/envs/common.py_** Added from email address NOTIFICATION_FROM_EMAIL.
+
+> **_lms/envs/production.py_** Added MANDRILL_API_KEY.
+
+> **_pavelib/prereqs.py_** Updated PRIVATE_REQS
+
+2. Added/Updated required settings for mandrill
+
+***
+
+## 9. ADG header integration ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/45)) ([LP-2347](https://philanthropyu.atlassian.net/browse/LP-2347))
+
+1. Integration ADG header and added CDN_LINK in settings.
+
+> **_lms/envs/common.py_** Added CDN_LINK for S3.
+
+2. Added CDN_LINK for S3
+
+***
+
+## 10. ADG setup ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/8)) ([LP-2373](https://philanthropyu.atlassian.net/browse/LP-2373))
+
+1. Added applications app in ADG and setup urls with lms
+
+> **_lms/urls.py_** Added adg_url_patterns.
+
+2. Added adg urls in lms urls.
+
+***
+
+## 11. Write Required APIs for application page 2
+ ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/88)) ([LP-2460](https://philanthropyu.atlassian.net/browse/LP-2460))
+
+1. Created APIs for user application page 2.
+
+> **_lms/urls.py_** Extended urls by adding urls for APIs at line 1011-1015.
+
+2. Added adg urls in lms urls.
+
+***
+
+## 12. Next Change Goes Here
