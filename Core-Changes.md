@@ -19,12 +19,9 @@ This page maintains the log of all the core changes that we made in the core cod
 
 > **_openedx/core/djangoapps/user_authn/views/login_form.py_** Updated import to use overridden RegistrationFormFactory
 
-> **_openedx/core/djangoapps/user_authn/views/register.py_** Updated import to use overridden RegistrationFormFactory
+> **_openedx/core/djangoapps/user_authn/views/register.py_** Conditionally overridden RegistrationFormFactory import
 
-> **_openedx/core/djangoapps/user_authn/views/tests/test_register.py_** updated RegistrationViewTest.setUp to patch the overridden RegistrationFormFactory
-
-
-2. Overridden the form factory to avoid core changes and just changed imports to use the overridden form factory, updated tests so that test can pass as per the core configuration and lastly updated RegisterView.js to remove a class on optional fields.
+2. Overridden the form factory to avoid core changes, used conditional imports to use the overridden form factory and updated RegisterView.js to remove a class on optional fields.
 
 3. * Needed to use the same views for registration and design didn't required any customisation so used that by just importing new form factory.
    * Removed redundant class which was hiding elements in RegisterView.js
@@ -204,4 +201,30 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 I am not able to find the PR and ticket for this change.
 
 ***
-## 13. Next Change Goes Here
+
+## 13. Fix tests  ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/120)) ([LP-2500](https://philanthropyu.atlassian.net/browse/LP-2500))
+1. Added All languages list in lms/envs/test.py and cms/envs/test.py. (I have added a direct commit to koa-master branch and cms/envs/test.py was updated in that commit.)
+
+> **_lms/envs/test.py_** Added LANGUAGES = [list of all languages]
+
+> **_cms/envs/test.py_** Added LANGUAGES = [list of all languages]. Added under [this](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/125/commits/1fcacbff20b09ba3041d8b4ab9ddbbf354f5792e) commit.
+
+
+2. Tests were failing due to updated languages list. We changed languages to make changes for transifex supported langs.
+
+3. Can override using decorator in tests but this was used at multiple places so added it in test.py.
+
+***
+
+## 14. Fix tests under edX upgrade ([commit](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/125/commits/0a94eb34574604344d8462a28a4aa43a58bd7590)) ([LP-2503](https://philanthropyu.atlassian.net/browse/LP-2503))
+1. Fixed test in commerce using back code as it was fixed in edX.
+
+> **_lms/djangoapps/commerce/api/v1/tests/test_views.py_** Fixed at line 179
+
+2. Tests were failing due to year change.
+
+3. Back coded to fix our jobs.
+
+***
+
+## 15. Next change goes here
