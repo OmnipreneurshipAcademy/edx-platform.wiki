@@ -183,11 +183,11 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 11. Language selector JS
+## 11. Language selector JS ([PR 1](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/7) [post fix PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/15)) ([LP-2341](https://philanthropyu.atlassian.net/browse/LP-2341))
 
 > **_common/static/js/src/lang_edx.js_** changed settings_language_selector.
 
-I am not able to find the PR and ticket for this change.
+These to support readio button for language switching, out of the box edX just support dropdown to show all languages and to switch b/w the languages.
 
 ***
 
