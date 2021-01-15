@@ -187,7 +187,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 > **_common/static/js/src/lang_edx.js_** changed settings_language_selector.
 
-These to support readio button for language switching, out of the box edX just support dropdown to show all languages and to switch b/w the languages.
+These changes are to support readio button for language switching, out of the box edX just support dropdown to show all languages and to switch b/w the languages.
 
 ***
 
