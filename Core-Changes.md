@@ -7,7 +7,7 @@ This page maintains the log of all the core changes that we made in the core cod
 ## Change Title ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/XX)) ([LP-XXXX](https://philanthropyu.atlassian.net/browse/LP-XXXX))
 1. Describe Core Changes. (Add core file paths)
 2. Why this core change is inevitable?
-3. Why you can't move this change to **openedx/adg**?
+3. Why can't we move this change to **openedx/adg**?
 
 
 ***
