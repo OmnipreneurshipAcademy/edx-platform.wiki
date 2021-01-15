@@ -183,18 +183,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 11. Write Required APIs for application page 2
- ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/88)) ([LP-2460](https://philanthropyu.atlassian.net/browse/LP-2460))
-
-1. Created APIs for user application page 2.
-
-> **_lms/urls.py_** Extended urls by adding urls for APIs at line 1011-1015.
-
-2. Added adg urls in lms urls.
-
-***
-
-## 12. Language selector JS
+## 11. Language selector JS
 
 > **_common/static/js/src/lang_edx.js_** changed settings_language_selector.
 
@@ -202,7 +191,7 @@ I am not able to find the PR and ticket for this change.
 
 ***
 
-## 13. Fix tests  ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/120)) ([LP-2500](https://philanthropyu.atlassian.net/browse/LP-2500))
+## 12. Fix tests  ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/120)) ([LP-2500](https://philanthropyu.atlassian.net/browse/LP-2500))
 1. Added All languages list in lms/envs/test.py and cms/envs/test.py. (I have added a direct commit to koa-master branch and cms/envs/test.py was updated in that commit.)
 
 > **_lms/envs/test.py_** Added LANGUAGES = [list of all languages]
@@ -216,7 +205,7 @@ I am not able to find the PR and ticket for this change.
 
 ***
 
-## 14. Fix tests under edX upgrade ([commit](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/125/commits/0a94eb34574604344d8462a28a4aa43a58bd7590)) ([LP-2503](https://philanthropyu.atlassian.net/browse/LP-2503))
+## 13. Fix tests under edX upgrade ([commit](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/125/commits/0a94eb34574604344d8462a28a4aa43a58bd7590)) ([LP-2503](https://philanthropyu.atlassian.net/browse/LP-2503))
 1. Fixed test in commerce using back code as it was fixed in edX.
 
 > **_lms/djangoapps/commerce/api/v1/tests/test_views.py_** Fixed at line 179
@@ -227,4 +216,4 @@ I am not able to find the PR and ticket for this change.
 
 ***
 
-## 15. Next change goes here
+## 14. Next change goes here
