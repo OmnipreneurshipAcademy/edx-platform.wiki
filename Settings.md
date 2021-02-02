@@ -15,15 +15,28 @@ This page contains all the settings required for the edX-platform.
 * Make sure the new config is enabled and add **en,ar** in **Released languages** textbox and save. Now you will see a language switch at the home page. English and Arabic is supported for now.
 
 ## Registration page settings:
-Add/Update following settings in your lms container.
-* After starting the container, run **make lms-shell**.
-* After getting in to the shell of lms, open **../../../etc/lms.yml** and Update or Add the settings given in the description [here](https://philanthropyu.atlassian.net/browse/DDO-14).
-* After adding the settings in the file lms.yml save the file and exit from the container.
-* Now we want these changes to persist so we need to commit.
-* Run **docker ps** locate the lms image in the list of images.
-* Now run **docker commit CONTAINER_ID IMAGE**. Replace container_id and image name with the container_id and name of lms container as listed by the previous command.
-* Restart lms and you will see all the changes.
 
+* `make lms-shell`
+* `vim /edx/etc/lms.yml`
+* Add/Update the following settings in the file and save the file.
+```
+ENABLE_COMBINED_LOGIN_REGISTRATION : true
+REGISTRATION_EXTENSION_FORM : openedx.adg.lms.registration_extension.forms.ExtendedProfileForm
+REGISTRATION_EXTRA_FIELDS:
+    city: required
+    confirm_email: hidden
+    country: hidden
+    gender: hidden
+    goals: hidden
+    honor_code: required
+    level_of_education: hidden
+    mailing_address: hidden
+    terms_of_service: hidden
+    year_of_birth: hidden
+    is_adg_employee: optional
+    company: hidden
+```
+* Commit the container
 
 ## Import Error: mandrill Issue (Configuring Mandrill on local machine)
 If you face **ImportError: No module named 'mandrill'** on local machine this means that you need to install and configure mandrill. For this we added mandrill in requirement file `edx-platform/requirements/adg/base.txt`. To install mandrill you need to follow following steps.
