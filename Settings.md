@@ -9,6 +9,22 @@ This page contains all the settings required for the edX-platform.
 ## Enable ADG theme:
 * Refer to the devstack [readme](https://github.com/OmnipreneurshipAcademy/devstack/tree/waqar/LP-2340#enable-adg-theme) to enable the theme for ADG.
 
+## Enable SSO OAuth:
+1. Go to the created app or create one (if one does not already exists) from the social app developer console e.g [LinkedIn App](https://www.linkedin.com/developers/apps), [Google API dashboard](https://console.cloud.google.com/apis/dashboard) and create credentials i.e API key and secret.
+2. In addition to the credentials, we also need to add the redirect URIs so that the target social app recognizes our urls when the authentication request is made. Eg In the case of Google, we would need to add _\<example-url>/auth/complete/google-oauth2/_ in the redirect uri list for it to work with \<example-url>.
+3. Go to the admin panel and add a new _Provider Configuration (OAuth)_ under the _THIRD-PARTY AUTHENTICATION_ application.
+4. While adding the details, keep the following in mind:
+* Select the checkboxes, **Enabled** and **Visible** otherwise the social auth button won't be visible in the login or register pages.
+* Add the icon css class in the **Icon Class** field. This will be used to display the icon in the social button.
+* Add an appropriate name for the social app in the **Name** field. E.g. LinkedIn for LinkedIn app.
+* Add the appropriate backend from the dropdown list, **Backend name**. E.g. google-oauth2 and linkedin-oauth2 for Google and LinkedIn respectively.
+* Add the key and secret (acquired in the step 1) in the **Client ID** and **Client Secret** fields respectively.
+* Add any other settings, like special scopes, you need to fetch in the **Other Settings** field. E.g. Add `{ "SCOPE": [“r_liteprofile", "r_emailaddress"], 
+"FIELD_SELECTORS": ["emailAddress"] }` while adding this provider configuration for LinkedIn in order to fetch a user's Email Address upon authentication.
+
+**Note:** A different redirect URI will have to be added for localhost, dev, staging and production servers as the urls are different. Replace the _\<example-url>_ with the target url before adding.
+
+
 ## Enable language support:
 * Go to the _/admin_ and open _dark lang configs table_.
 * Add a new dark lang config
