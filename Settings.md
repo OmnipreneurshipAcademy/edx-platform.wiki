@@ -14,7 +14,7 @@ This page contains all the settings required for the edX-platform.
 * Add a new dark lang config
 * Make sure the new config is enabled and add **en,ar** in **Released languages** textbox and save. Now you will see a language switch at the home page. English and Arabic is supported for now.
 
-## Registration page settings:
+## Registration page and x_frame settings:
 
 * `make lms-shell`
 * `vim /edx/etc/lms.yml`
@@ -35,6 +35,7 @@ REGISTRATION_EXTRA_FIELDS:
     year_of_birth: hidden
     is_adg_employee: optional
     company: hidden
+X_FRAME_OPTIONS: 'SAMEORIGIN'
 ```
 * Commit the container
 
