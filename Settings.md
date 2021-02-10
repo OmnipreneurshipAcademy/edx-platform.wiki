@@ -10,10 +10,10 @@ This page contains all the settings required for the edX-platform.
 * Refer to the devstack [readme](https://github.com/OmnipreneurshipAcademy/devstack/tree/waqar/LP-2340#enable-adg-theme) to enable the theme for ADG.
 
 ## Enable SSO OAuth:
-1. Go to the created app or create one (if one does not already exists) from the social app developer console e.g [LinkedIn App](https://www.linkedin.com/developers/apps), [Google API dashboard](https://console.cloud.google.com/apis/dashboard) and create credentials i.e API key and secret.
+1. Go to the created app or create one (if one does not already exists) from the social app developer console e.g [LinkedIn App](https://www.linkedin.com/developers/apps), [Google API dashboard](https://console.cloud.google.com/apis/dashboard) and create credentials i.e API key and secret. Current credentials for both Google and LinkedIn can be found [here](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/).
 2. In addition to the credentials, we also need to add the redirect URIs so that the target social app recognizes our urls when the authentication request is made. Eg In the case of Google, we would need to add _\<example-url>/auth/complete/google-oauth2/_ in the redirect uri list for it to work with \<example-url>.
 3. Go to the admin panel and add a new _Provider Configuration (OAuth)_ under the _THIRD-PARTY AUTHENTICATION_ application.
-4. While adding the details, keep the following in mind:
+4. While adding the details, refer to [this document](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/) for the config details and keep the following things in mind:
 * Select the checkboxes, **Enabled** and **Visible** otherwise the social auth button won't be visible in the login or register pages.
 * Add the icon css class in the **Icon Class** field. This will be used to display the icon in the social button.
 * Add an appropriate name for the social app in the **Name** field. E.g. LinkedIn for LinkedIn app.
