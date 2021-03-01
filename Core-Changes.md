@@ -64,7 +64,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 5. Sign-in and Forgot password ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/49)) ([LP-2348](https://philanthropyu.atlassian.net/browse/LP-2348)) [LP-2349](https://philanthropyu.atlassian.net/browse/LP-2349)
+## 5. Sign-in and Forgot password ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/49)) ([LP-2348](https://philanthropyu.atlassian.net/browse/LP-2348)) [LP-2349](https://philanthropyu.atlassian.net/browse/LP-2349) ([LP-2562](https://philanthropyu.atlassian.net/browse/LP-2562) - [PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/179))
 1. Updated form placeholders, instructions and labels as required by the designs [here](https://www.figma.com/file/ZcJYkDGaxDw0I42H1DYvZX/ADG-Phase-1?node-id=1604%3A1959)
 
 > **_lms/static/js/student_account/views/LoginView.js_** updated success message for forgot password
@@ -80,7 +80,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 3. * Overridden methods in adg directory to use those I had to do a few core changes
    * Overridden react component and also had to override the path to that.
-   * Success message was hard coded so had to change that in core file.
+   * Success message was hard coded so had to change that in core file. (Success message was changed again under the scope of LP-2562)
 
 ***
 
