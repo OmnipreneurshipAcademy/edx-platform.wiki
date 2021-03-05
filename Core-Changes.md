@@ -216,4 +216,11 @@ These changes are to support readio button for language switching, out of the bo
 
 ***
 
-## 14. Next change goes here
+## 14. Integrate MSP assessment XBlock with ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/192)) ([LP-2574](https://philanthropyu.atlassian.net/browse/LP-2574))
+1. Added the following line in `edx-platform/setup.py` (line #38)
+
+`"msp_dashboard = msp_assessment.msp_dashboard.tabs:MspDashboardTab",`
+
+2. This core change is necessary to install the msp assessment xblock and make it functional.
+
+3. The change has to be made in the setup script for the Open edx package, which is a core file.
