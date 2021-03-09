@@ -224,3 +224,12 @@ These changes are to support readio button for language switching, out of the bo
 2. This core change is necessary to install the msp assessment xblock and make it functional.
 
 3. The change has to be made in the setup script for the Open edx package, which is a core file.
+
+***
+
+## 15. Filter Courses on Course Catalog ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/198)) ([LP-2523](https://philanthropyu.atlassian.net/browse/LP-2523))
+1. Changed imports in _lms/djangoapps/courseware/views/views.py_ Removed import at line 67 and added import at 92.
+
+2. This is necessary to use our method of listing down the courses.
+
+3. Moved the method to adg directory but the import was to be done in the core file.
