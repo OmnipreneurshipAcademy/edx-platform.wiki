@@ -80,20 +80,3 @@ Save docker changes by using command `docker commit -m="Your Message" IMAGE_ID_H
 
 6. Got to studio-shell and repeat step 5 but for Studio yml file `vim /edx/etc/studio.yml`
 7. Commit your docker image
-
-## Installing MSP Assessment Xblock
-
-Make sure your github user has access to the [MSP Assessment repo](https://github.com/philanthropy-u/edx-msp-assessment-xblock)
-
-### Install MSP assessment Xblock in LMS
-
-1. Go to lms-shell and activate the environment
-2. Run the following command:
-`pip install -e git+https://github.com/philanthropy-u/edx-msp-assessment-xblock.git#egg=msp-assessment-xblock`
-3. Since it is a private repo, you will be required to enter your Github username and password. If two factor authentication is enabled in your Github account, you'll need to enter your [Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) as password.
-4. Commit the container
-
-### Install MSP Xblock in CMS
-
-1. Go to studio-shell and activate the environment
-2. Execute the above mentioned Steps 2-4
