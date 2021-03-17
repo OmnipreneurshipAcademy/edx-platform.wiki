@@ -233,3 +233,16 @@ These changes are to support readio button for language switching, out of the bo
 2. This is necessary to use our method of listing down the courses.
 
 3. Moved the method to adg directory but the import was to be done in the core file.
+
+***
+
+## 16. Integrate Course About page ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/210)) ([LP-2501](https://philanthropyu.atlassian.net/browse/LP-2501))
+1. Changed imports in _lms/djangoapps/courseware/views/views.py_ Imported another function at line 92.
+
+2. Updated context with a call to the aforementioned imported function, at line 987-988.
+
+3. The corresponding related code is in an adg directory titled courseware_override. However, it had to be imported and called to work.
+
+4. This is necessary as we need the extra context to cater adg course about page requirements.
+
+***
