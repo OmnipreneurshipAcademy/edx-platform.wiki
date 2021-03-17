@@ -237,12 +237,13 @@ These changes are to support readio button for language switching, out of the bo
 ***
 
 ## 16. Integrate Course About page ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/210)) ([LP-2501](https://philanthropyu.atlassian.net/browse/LP-2501))
-1. Changed imports in _lms/djangoapps/courseware/views/views.py_ Imported another function at line 92.
+1. The following changes were made in in _lms/djangoapps/courseware/views/views.py_
+> Imported function get_extra_course_about_context at line #92. 
 
-2. Updated context with a call to the aforementioned imported function, at line 987-988.
+> Updated course_about context with a call to the get_extra_course_about_context function, at line #987-988.
 
-3. The corresponding related code is in an adg directory titled courseware_override. However, it had to be imported and called to work.
+2. This is necessary as we need the extra context to cater adg course about page requirements.
 
-4. This is necessary as we need the extra context to cater adg course about page requirements.
+3. All of the relevant code is in an adg directory named _courseware_override_. However, it had to be imported and called in the core file in order to reflect the changes.
 
 ***
