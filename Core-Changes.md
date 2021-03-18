@@ -237,7 +237,7 @@ These changes are to support readio button for language switching, out of the bo
 ***
 
 ## 16. Integrate Course About page ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/210)) ([LP-2501](https://philanthropyu.atlassian.net/browse/LP-2501))
-1. The following changes were made in in _lms/djangoapps/courseware/views/views.py_
+1. The following changes were made in _lms/djangoapps/courseware/views/views.py_
 > Imported function get_extra_course_about_context at line #92. 
 
 > Updated course_about context with a call to the get_extra_course_about_context function, at line #987-988.
@@ -245,5 +245,12 @@ These changes are to support readio button for language switching, out of the bo
 2. This is necessary as we need the extra context to cater adg course about page requirements.
 
 3. All of the relevant code is in an adg directory named _courseware_override_. However, it had to be imported and called in the core file in order to reflect the changes.
+
+***
+## 17. Redirection and Textual Issues on ADG Platform ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/214)) ([LP-2588](https://philanthropyu.atlassian.net/browse/LP-2588))
+Upon hitting the root url, authenticated user was redirected to dashboard and unauthenticated user to home page/marketing page. However, we want both users (authenticated and unauthenticated) to be redirected to marketing page. 
+If we were to override the view performing the above task to only redirect to marketing page, still we would have to make core change in url.py to point to this new view, plus the current view would become a dead piece of code which would never be reached. Hence, it was decided to make core change in the view.
+1. The following change was made in _lms/djangoapps/branding/views.py_
+> remove lines 38 to 47 which redirects authenticated user to dashboard.
 
 ***
