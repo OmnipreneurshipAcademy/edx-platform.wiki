@@ -247,10 +247,20 @@ These changes are to support readio button for language switching, out of the bo
 3. All of the relevant code is in an adg directory named _courseware_override_. However, it had to be imported and called in the core file in order to reflect the changes.
 
 ***
-## 17. Redirection and Textual Issues on ADG Platform ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/214)) ([LP-2588](https://philanthropyu.atlassian.net/browse/LP-2588))
-Upon hitting the root url, authenticated user was redirected to dashboard and unauthenticated user to home page/marketing page. However, we want both users (authenticated and unauthenticated) to be redirected to marketing page. 
-If we were to override the view performing the above task to only redirect to marketing page, still we would have to make core change in url.py to point to this new view, plus the current view would become a dead piece of code which would never be reached. Hence, it was decided to make core change in the view.
-1. The following change was made in _lms/djangoapps/branding/views.py_
-> remove lines 38 to 47 which redirects authenticated user to dashboard.
+## 17. Redirection and Textual Issues on ADG Platform ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/223)) ([LP-2588](https://philanthropyu.atlassian.net/browse/LP-2588))
+Upon hitting the root url, authenticated users were redirected to dashboard and unauthenticated users to home page. However, we want both users (authenticated and unauthenticated) to be redirected to home page except for when they login or signup, then they should be redirected to dashboard. 
+
+1. For this purpose a new helper function has been added which checks if the user is being referred from login or signup and following changes have been made in _lms/djangoapps/branding/views.py_
+> add a new import 
+
+`from openedx.adg.lms.branding_extension.helpers import is_referred_by_login_or_register`
+
+> change the docstring of index view to 
+
+`Redirects to main page -- info page if user authenticated and redirected from login or register, or marketing if not`
+
+> change the first condition in index view to 
+
+`if request.user.is_authenticated and is_referred_by_login_or_register(request)`
 
 ***
