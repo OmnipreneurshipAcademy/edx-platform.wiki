@@ -264,3 +264,14 @@ Upon hitting the root url, authenticated users were redirected to dashboard and 
 `if request.user.is_authenticated and is_referred_by_login_or_register(request)`
 
 ***
+
+
+*****
+## 18. Updating py2neo package in requrement files [LP-2613](https://philanthropyu.atlassian.net/browse/LP-2613)
+
+Changed `py2neo==3.1.2` to `-e git+https://github.com/technige/py2neo.git@py2neo-3.1.2#egg=py2neo==3.1.2` in all edx requrement files
+
+**Reason**
+
+This change cannot be averted. Using `py2neo==3.1.2` breaks edx setup specially pipelines. See context of [LP-2613](https://philanthropyu.atlassian.net/browse/LP-2613) for detail.
+*****
