@@ -1,0 +1,1 @@
+Please refer to [this](https://docs.google.com/document/d/1cVBNGzX2DIks8twhX3dZmS47xRWU5VAiMrYEI_U2Rz0/edit) document for steps related to enabling course certificates.
