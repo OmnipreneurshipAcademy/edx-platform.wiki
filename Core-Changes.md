@@ -275,3 +275,13 @@ Changed `py2neo==3.1.2` to `-e git+https://github.com/technige/py2neo.git@py2neo
 
 This change cannot be averted. Using `py2neo==3.1.2` breaks edx setup specially pipelines. See context of [LP-2613](https://philanthropyu.atlassian.net/browse/LP-2613) for detail.
 *****
+
+*****
+## 19. Add upcomming webinars in learn page [LP-2623](https://philanthropyu.atlassian.net/browse/LP-2623)
+
+Add upcomming webinars in context of `def courses` of `edx-platform/lms/djangoapps/courseware/views/views.py`
+
+**Reason**
+
+We need to add upcomming webinars in learn page for that we need to get all upcomming webinars in asscending order and add in course's context which will than render in `courseware/courses.html`. See context of [LP-2623](https://philanthropyu.atlassian.net/browse/LP-2623) for detail.
+*****
