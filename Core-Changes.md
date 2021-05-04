@@ -285,3 +285,16 @@ Add upcomming webinars in context of `def courses` of `edx-platform/lms/djangoap
 
 We need to add upcomming webinars in learn page for that we need to get all upcomming webinars in asscending order and add in course's context which will than render in `courseware/courses.html`. See context of [LP-2623](https://philanthropyu.atlassian.net/browse/LP-2623) for detail.
 *****
+
+
+*****
+
+## Send account activation emails ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/313)) ([LP-2661](https://philanthropyu.atlassian.net/browse/LP-2661))
+1. ADG email templates were not used and default edX OOTB emails were sent in 2 cases, which were missed when we overridden all the emails. To send ADG emails we had to do some core changes.
+`common/djangoapps/third_party_auth/views.py` Line 21 & Line 56
+`openedx/core/djangoapps/user_authn/views/login.py` Line 32, 33 & Line 178
+`openedx/core/djangoapps/user_authn/views/register.py` Line 39 & Line 237
+2. Cannot move all the logic in adg so had to replace the method call which sends email.
+3. It was all core functionality and we just need to send different emails so had to do core changes.
+
+*****
