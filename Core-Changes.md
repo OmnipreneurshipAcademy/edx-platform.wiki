@@ -289,12 +289,18 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 
 *****
 
-## Send account activation emails ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/313)) ([LP-2661](https://philanthropyu.atlassian.net/browse/LP-2661))
+## 20. Send account activation emails ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/313)) ([LP-2661](https://philanthropyu.atlassian.net/browse/LP-2661))
 1. ADG email templates were not used and default edX OOTB emails were sent in 2 cases, which were missed when we overridden all the emails. To send ADG emails we had to do some core changes.
 `common/djangoapps/third_party_auth/views.py` Line 21 & Line 56
 `openedx/core/djangoapps/user_authn/views/login.py` Line 32, 33 & Line 178
 `openedx/core/djangoapps/user_authn/views/register.py` Line 39 & Line 237
 2. Cannot move all the logic in adg so had to replace the method call which sends email.
 3. It was all core functionality and we just need to send different emails so had to do core changes.
+
+## 21. Back port fix: Reduce safe-sessions false alarms ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/360)) ([LP-2688](https://philanthropyu.atlassian.net/browse/LP-2688))
+1. Back port [fix: Reduce safe-sessions false alarms.](https://github.com/edx/edx-platform/pull/27231/commits/118f095110a91202a8e3704b5d908d3cf53b7568)
+2. Because edX has changed the core code due the same issue we are facing.
+3. Why can't we move this change to **openedx/adg**?
+   As edX already has changed this core code, we are just back porting it.
 
 *****
