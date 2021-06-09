@@ -304,3 +304,11 @@ We need to add upcomming webinars in learn page for that we need to get all upco
    As edX already has changed this core code, we are just back porting it.
 
 *****
+
+## Add omni academy support url ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/318)) ([LP-2662](https://philanthropyu.atlassian.net/browse/LP-2662))
+1. Updated a setting to show term of service and updated login support url.
+`lms/envs/common.py` Line 2734
+`lms/static/js/student_account/views/LoginView.js` Line 229 and Line 236
+2. Updated a setting so settings file changed. Updated js file to use the dynamic link.
+
+*****
