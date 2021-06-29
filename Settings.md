@@ -80,3 +80,34 @@ Save docker changes by using command `docker commit -m="Your Message" IMAGE_ID_H
 
 6. Got to studio-shell and repeat step 5 but for Studio yml file `vim /edx/etc/studio.yml`
 7. Commit your docker image
+
+## Enable instructors in studio
+To enable instructors we need to add following feature flag in studio.yml
+* make studio-shell
+* vim /edx/etc/studio.yml
+* Add feature flag `ENABLE_EXTENDED_COURSE_DETAILS` with value `true` under `FEATURES`
+* Save and exit
+* Commit docker to preserve changed settings
+* Restart studio
+
+## Set course default mode
+As per the business requirements of ADG all of the courses should be created in `honor` mode, so instead of setting mode for every individual course in order to enable certificate we can follow these steps and set `honor` as default course mode.
+
+* make studio-shell
+* vim /edx/etc/studio.yml
+* Add this setting anywhere in the file
+```
+COURSE_MODE_DEFAULTS:
+    bulk_sku: None
+    currency: None
+    description: None
+    expiration_datetime: None
+    min_price: 0
+    name: 'Honor'
+    sku: None
+    slug: 'honor'
+    suggested_prices: ''
+```
+* Save and exit
+* Commit docker to preserve changed settings
+* Restart studio
