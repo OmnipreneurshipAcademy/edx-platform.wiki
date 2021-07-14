@@ -310,12 +310,3 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 `lms/envs/common.py` Line 2734
 `lms/static/js/student_account/views/LoginView.js` Line 229 and Line 236
 2. Updated a setting so settings file changed. Updated js file to use the dynamic link.
-
-*****
-
-## Validate registration fields only if they have some value ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/415)) ([LP-2753](https://philanthropyu.atlassian.net/browse/LP-2753))
-1. Add a check before sending request to registration validation url to send only those values which have some value
-  `edx-platform/lms/static/js/student_account/views/RegisterView.js` Line 557
-2. Because we can't override this whole javascript for just a small change. So we have to add this check from where we are actually calling validation api 
-
-*****
