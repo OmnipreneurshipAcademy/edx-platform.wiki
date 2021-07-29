@@ -147,7 +147,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 9. Setup Mandrill Client for ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/13)) ([LP-2390](https://philanthropyu.atlassian.net/browse/LP-2390))
+## 10. Setup Mandrill Client for ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/13)) ([LP-2390](https://philanthropyu.atlassian.net/browse/LP-2390))
 
 1. Setup for mandrill client.
 
@@ -163,7 +163,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 9. ADG header integration ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/45)) ([LP-2347](https://philanthropyu.atlassian.net/browse/LP-2347))
+## 11. ADG header integration ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/45)) ([LP-2347](https://philanthropyu.atlassian.net/browse/LP-2347))
 
 1. Integration ADG header and added CDN_LINK in settings.
 
@@ -173,7 +173,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 10. ADG setup ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/8)) ([LP-2373](https://philanthropyu.atlassian.net/browse/LP-2373))
+## 12. ADG setup ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/8)) ([LP-2373](https://philanthropyu.atlassian.net/browse/LP-2373))
 
 1. Added applications app in ADG and setup urls with lms
 
@@ -183,7 +183,7 @@ The best place for fixtures which you want to use in any ADG app is conftest.py 
 
 ***
 
-## 11. Language selector JS ([PR 1](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/7), [post fix PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/15)) ([LP-2341](https://philanthropyu.atlassian.net/browse/LP-2341))
+## 13. Language selector JS ([PR 1](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/7), [post fix PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/15)) ([LP-2341](https://philanthropyu.atlassian.net/browse/LP-2341))
 
 > **_common/static/js/src/lang_edx.js_** changed settings_language_selector.
 
@@ -191,7 +191,7 @@ These changes are to support readio button for language switching, out of the bo
 
 ***
 
-## 12. Fix tests  ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/120)) ([LP-2500](https://philanthropyu.atlassian.net/browse/LP-2500))
+## 14. Fix tests  ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/120)) ([LP-2500](https://philanthropyu.atlassian.net/browse/LP-2500))
 1. Added All languages list in lms/envs/test.py and cms/envs/test.py. (I have added a direct commit to koa-master branch and cms/envs/test.py was updated in that commit.)
 
 > **_lms/envs/test.py_** Added LANGUAGES = [list of all languages]
@@ -205,7 +205,7 @@ These changes are to support readio button for language switching, out of the bo
 
 ***
 
-## 13. Fix tests under edX upgrade ([commit](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/125/commits/0a94eb34574604344d8462a28a4aa43a58bd7590)) ([LP-2503](https://philanthropyu.atlassian.net/browse/LP-2503))
+## 15. Fix tests under edX upgrade ([commit](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/125/commits/0a94eb34574604344d8462a28a4aa43a58bd7590)) ([LP-2503](https://philanthropyu.atlassian.net/browse/LP-2503))
 1. Fixed test in commerce using back code as it was fixed in edX.
 
 > **_lms/djangoapps/commerce/api/v1/tests/test_views.py_** Fixed at line 179
@@ -216,7 +216,7 @@ These changes are to support readio button for language switching, out of the bo
 
 ***
 
-## 14. Integrate MSP assessment XBlock with ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/192)) ([LP-2574](https://philanthropyu.atlassian.net/browse/LP-2574))
+## 16. Integrate MSP assessment XBlock with ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/192)) ([LP-2574](https://philanthropyu.atlassian.net/browse/LP-2574))
 1. Added the following line in `edx-platform/setup.py` (line #38)
 
 `"msp_dashboard = msp_assessment.msp_dashboard.tabs:MspDashboardTab",`
@@ -227,7 +227,7 @@ These changes are to support readio button for language switching, out of the bo
 
 ***
 
-## 15. Filter Courses on Course Catalog ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/198)) ([LP-2523](https://philanthropyu.atlassian.net/browse/LP-2523))
+## 17. Filter Courses on Course Catalog ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/198)) ([LP-2523](https://philanthropyu.atlassian.net/browse/LP-2523))
 1. Changed imports in _lms/djangoapps/courseware/views/views.py_ Removed import at line 67 and added import at 92.
 
 2. This is necessary to use our method of listing down the courses.
@@ -236,7 +236,7 @@ These changes are to support readio button for language switching, out of the bo
 
 ***
 
-## 16. Integrate Course About page ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/210)) ([LP-2501](https://philanthropyu.atlassian.net/browse/LP-2501))
+## 18. Integrate Course About page ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/210)) ([LP-2501](https://philanthropyu.atlassian.net/browse/LP-2501))
 1. The following changes were made in _lms/djangoapps/courseware/views/views.py_
 > Imported function get_extra_course_about_context at line #92. 
 
@@ -247,7 +247,7 @@ These changes are to support readio button for language switching, out of the bo
 3. All of the relevant code is in an adg directory named _courseware_override_. However, it had to be imported and called in the core file in order to reflect the changes.
 
 ***
-## 17. Redirection and Textual Issues on ADG Platform ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/223)) ([LP-2588](https://philanthropyu.atlassian.net/browse/LP-2588))
+## 19. Redirection and Textual Issues on ADG Platform ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/223)) ([LP-2588](https://philanthropyu.atlassian.net/browse/LP-2588))
 Upon hitting the root url, authenticated users were redirected to dashboard and unauthenticated users to home page. However, we want both users (authenticated and unauthenticated) to be redirected to home page except for when they login or signup, then they should be redirected to dashboard. 
 
 1. For this purpose a new helper function has been added which checks if the user is being referred from login or signup and following changes have been made in _lms/djangoapps/branding/views.py_
@@ -267,7 +267,7 @@ Upon hitting the root url, authenticated users were redirected to dashboard and 
 
 
 *****
-## 18. Updating py2neo package in requrement files [LP-2613](https://philanthropyu.atlassian.net/browse/LP-2613)
+## 20. Updating py2neo package in requrement files [LP-2613](https://philanthropyu.atlassian.net/browse/LP-2613)
 
 Changed `py2neo==3.1.2` to `-e git+https://github.com/technige/py2neo.git@py2neo-3.1.2#egg=py2neo==3.1.2` in all edx requrement files
 
@@ -277,7 +277,7 @@ This change cannot be averted. Using `py2neo==3.1.2` breaks edx setup specially 
 *****
 
 *****
-## 19. Add upcomming webinars in learn page [LP-2623](https://philanthropyu.atlassian.net/browse/LP-2623)
+## 21. Add upcomming webinars in learn page [LP-2623](https://philanthropyu.atlassian.net/browse/LP-2623)
 
 Add upcomming webinars in context of `def courses` of `edx-platform/lms/djangoapps/courseware/views/views.py`
 
@@ -289,7 +289,7 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 
 *****
 
-## 20. Send account activation emails ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/313)) ([LP-2661](https://philanthropyu.atlassian.net/browse/LP-2661))
+## 22. Send account activation emails ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/313)) ([LP-2661](https://philanthropyu.atlassian.net/browse/LP-2661))
 1. ADG email templates were not used and default edX OOTB emails were sent in 2 cases, which were missed when we overridden all the emails. To send ADG emails we had to do some core changes.
 `common/djangoapps/third_party_auth/views.py` Line 21 & Line 56
 `openedx/core/djangoapps/user_authn/views/login.py` Line 32, 33 & Line 178
@@ -297,7 +297,7 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 2. Cannot move all the logic in adg so had to replace the method call which sends email.
 3. It was all core functionality and we just need to send different emails so had to do core changes.
 
-## 21. Back port fix: Reduce safe-sessions false alarms ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/360)) ([LP-2688](https://philanthropyu.atlassian.net/browse/LP-2688))
+## 23. Back port fix: Reduce safe-sessions false alarms ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/360)) ([LP-2688](https://philanthropyu.atlassian.net/browse/LP-2688))
 1. Back port [fix: Reduce safe-sessions false alarms.](https://github.com/edx/edx-platform/pull/27231/commits/118f095110a91202a8e3704b5d908d3cf53b7568)
 2. Because edX has changed the core code due the same issue we are facing.
 3. Why can't we move this change to **openedx/adg**?
@@ -305,7 +305,7 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 
 *****
 
-## 22. Add omni academy support url ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/318)) ([LP-2662](https://philanthropyu.atlassian.net/browse/LP-2662))
+## 24. Add omni academy support url ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/318)) ([LP-2662](https://philanthropyu.atlassian.net/browse/LP-2662))
 1. Updated a setting to show term of service and updated login support url.
 `lms/envs/common.py` Line 2734
 `lms/static/js/student_account/views/LoginView.js` Line 229 and Line 236
@@ -313,7 +313,7 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 
 *****
 
-## 23. Back port fix: [SE-4101] fix: address VisibleBlocks caching race condition ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/457)) ([LP-2805](https://philanthropyu.atlassian.net/browse/LP-2805))
+## 25. Back port fix: [SE-4101] fix: address VisibleBlocks caching race condition ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/457)) ([LP-2805](https://philanthropyu.atlassian.net/browse/LP-2805))
 1. Back port [SE-4101] fix: address VisibleBlocks caching race condition.(https://github.com/edx/edx-platform/pull/27359)
 2. Because edX has changed the core code due to the same issue we are facing.
 3. Why can't we move this change to **openedx/adg**?
