@@ -310,3 +310,11 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 `lms/envs/common.py` Line 2734
 `lms/static/js/student_account/views/LoginView.js` Line 229 and Line 236
 2. Updated a setting so settings file changed. Updated js file to use the dynamic link.
+
+*****
+
+## 23. Back port fix: [SE-4101] fix: address VisibleBlocks caching race condition ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/457)) ([LP-2805](https://philanthropyu.atlassian.net/browse/LP-2805))
+1. Back port [SE-4101] fix: address VisibleBlocks caching race condition.(https://github.com/edx/edx-platform/pull/27359)
+2. Because edX has changed the core code due to the same issue we are facing.
+3. Why can't we move this change to **openedx/adg**?
+   As edX already has changed this core code, we are just back porting it.
