@@ -318,3 +318,18 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 2. Because edX has changed the core code due to the same issue we are facing.
 3. Why can't we move this change to **openedx/adg**?
    As edX already has changed this core code, we are just back porting it.
+
+*****
+
+## 26. Segment Integration for ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/533)) ([LP-2831](https://philanthropyu.atlassian.net/browse/LP-2831))
+1. We need to emit events for when a course is started and when one is completed (passed or failed). We also need an event that is emitted when a new user is registered. Therefore, we made the following core changes:
+
+> **_lms/djangoapps/grades/models.py_** - Line #31-33, #660-662
+
+> **_common/djangoapps/student/models.py_** - Line #58-59, #1360-1362
+
+> **_openedx/core/djangoapps/user_authn/views/register.py_** - Line #85, #246-249
+
+2. Because we need to emit this event when an enrolment or grade calculation happens. As we are using openedx's code for enrolment and for grading, we have to add the event emits there as well.
+3. All the logic is already written in **openedx/adg**. We just need to call our emit function in the core code as we are using that functionality and we want to emit events related to it as well.
+  
