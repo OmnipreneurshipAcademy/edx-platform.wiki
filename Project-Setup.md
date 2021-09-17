@@ -1,0 +1,1 @@
+Setup can be done using [this document.](https://docs.google.com/document/d/1MjAbFMtCYBCrCJlVVQlj1KV20Ufz_-jS6_5L3XsZJwA/edit) 
