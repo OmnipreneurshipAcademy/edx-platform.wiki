@@ -333,3 +333,22 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 2. Because we need to emit this event when an enrolment or grade calculation happens. As we are using openedx's code for enrolment and for grading, we have to add the event emits there as well.
 3. All the logic is already written in **openedx/adg**. We just need to call our emit function in the core code as we are using that functionality and we want to emit events related to it as well.
   
+
+## 27. Populate and link the Terms of Use and Privacy Policy pages for ADG ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/475)) ([LP-2354](https://philanthropyu.atlassian.net/browse/LP-2354))
+1. We need to update settings
+
+> **_lms/envs/common.py_** - Line #2743
+
+2. Because we need to add link for privacy page
+3. Because its a settings map, We need to update it here.
+
+
+## 28. [BACKPORT] Transcripts for videos are not uploading ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/498)) ([LP-2846](https://philanthropyu.atlassian.net/browse/LP-2846))
+1. It is fix backported from open edX.
+
+> **_cms/djangoapps/contentstore/views/transcript_settings.py_** - Line #236
+> **_cms/djangoapps/contentstore/views/transcripts_ajax.py_** - Line #112, 225
+> **_common/lib/xmodule/xmodule/video_module/video_handlers.py_** - Line #494
+
+2. Because its is change in core code and backported from openedx.
+
