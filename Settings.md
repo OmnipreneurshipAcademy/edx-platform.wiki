@@ -76,7 +76,7 @@ You can open file with vim `vim /edx/etc/lms.yml` and add following keys
 1. MAILCHIMP_API_KEY: '[MAILCHIMP_API_KEY](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
 1. MAILCHIMP_LIST_ID: '[MAILCHIMP_LIST_ID](https://docs.google.com/document/d/1yBO9OCMPCkEV256X16Uaw7nhIjDdEa16Zp6AI-aA9QQ/edit?usp=sharing)'
 
-Save docker changes by using command `docker commit -m="Your Message" IMAGE_ID_HERE edxops/edxapp:juniper.master`
+Save docker changes by using command `docker commit -m="Your Message" <CONTAINER_ID> edxops/edxapp:koa.master`
 
 6. Got to studio-shell and repeat step 5 but for Studio yml file `vim /edx/etc/studio.yml`
 7. Commit your docker image
