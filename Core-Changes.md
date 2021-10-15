@@ -355,7 +355,7 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 
 ## Implement registration for invited admins ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/588)) ([LP-2847](https://philanthropyu.atlassian.net/browse/LP-2847))
 1. Add logic to set default value if user is registering himself through Invitation email
-> **/openedx/core/djangoapps/user_authn/views/registration_form.py ** - Line 439
+> **/openedx/core/djangoapps/user_authn/views/registration_form.py** - Line 439
 2. Because we are using core functionality for registration and we just want prefilled email and company if user is registering himself through invitation email
 3. Because registration is core functionality we don't have overridden registration process. So have to add this check if user is_invited then set default values in registration form
 
