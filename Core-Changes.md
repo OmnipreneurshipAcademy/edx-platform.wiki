@@ -353,9 +353,16 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 2. Because its is change in core code and backported from openedx.
 
 
-## Implement registration for invited admins ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/588)) ([LP-2847](https://philanthropyu.atlassian.net/browse/LP-2847))
+## 29. Implement registration for invited admins ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/588)) ([LP-2847](https://philanthropyu.atlassian.net/browse/LP-2847))
 1. Add logic to set default value if user is registering himself through Invitation email
 > **/openedx/core/djangoapps/user_authn/views/registration_form.py** - Line 439
 2. Because we are using core functionality for registration and we just want prefilled email and company if user is registering himself through invitation email
 3. Because registration is core functionality we don't have overridden registration process. So have to add this check if user is_invited then set default values in registration form
 
+## 30. Integrate Delete Account, Reset Password & SSO Functionality on Account Page ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/652/)) ([LP-2938](https://philanthropyu.atlassian.net/browse/LP-2938))
+1. We need to remove the notifications flow for account deletion as it was failing.
+> **/openedx/core/djangoapps/user_api/accounts/views.py** - Line #447-467
+
+2. Openedx default notification flow breaks when user is deleted. We do not need any notification on deletion anyway so we have decided to remove that flow altogether.
+
+3. As it is a part of core functionality that is failing, we will have to remove it from the core file. We cannot do anything from **openedx/adg** in this case.
