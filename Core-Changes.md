@@ -366,3 +366,4 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 2. Openedx default notification flow breaks when user is deleted. We do not need any notification on deletion anyway so we have decided to remove that flow altogether.
 
 3. As it is a part of core functionality that is failing, we will have to remove it from the core file. We cannot do anything from **openedx/adg** in this case.
+
