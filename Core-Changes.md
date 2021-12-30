@@ -367,3 +367,11 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 
 3. As it is a part of core functionality that is failing, we will have to remove it from the core file. We cannot do anything from **openedx/adg** in this case.
 
+
+## 31. Confirm enrollment & Unenroll from other versions of a course ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/701)) ([LP-2972](https://philanthropyu.atlassian.net/browse/LP-2972))
+1. We need to unenroll user from all other enrolled versions when a user tries to enroll in more than 1 version of a course.
+> **common/djangoapps/student/views/management.py** - Line #50, Line #370-378
+
+2. Need to inject custom logic in enrollment.
+
+3. Enrollment is core functionality, we need to inject custom logic.
