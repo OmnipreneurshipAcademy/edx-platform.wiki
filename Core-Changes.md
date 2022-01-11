@@ -378,7 +378,7 @@ We need to add upcomming webinars in learn page for that we need to get all upco
 
 
 ## 32. Fix failing unit test ([PR](https://github.com/OmnipreneurshipAcademy/edx-platform/pull/709)) ([LP-2987](https://philanthropyu.atlassian.net/browse/LP-2987))
-1. A type error was being caused because, instead of string an object was being passed to mode an argument in create method of CourseEnrollmentFactory. Hence, in 
+1. A type error was being caused because, instead of string an object was being passed to mode as argument in create method of CourseEnrollmentFactory. Hence, in 
 > **lms/djangoapps/experiments/tests/test_views_custom.py** - Line #200
 
 ```mode=course_mode,```
